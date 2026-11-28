@@ -4478,6 +4478,9 @@ function setupEventListeners() {
       renderSubjectsTable();
       renderRoomsTable();
       renderAssignmentsTable();
+      if (typeof loadFacultyAvailability === "function") {
+        loadFacultyAvailability();
+      }
     } catch (err) {
       console.warn("Background data sync warning:", err);
     }
