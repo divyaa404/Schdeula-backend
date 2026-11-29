@@ -32,7 +32,7 @@ if %ERRORLEVEL% neq 0 (
     echo  Would you like to start Schedula in Native Python mode instead? (Y/N)
     set /p FALLBACK="> "
     if /i "!FALLBACK!"=="Y" (
-        call start.bat
+        call "%~dp0start.bat"
         exit /b 0
     )
     pause
@@ -65,7 +65,7 @@ if %ERRORLEVEL% neq 0 (
     echo  Would you like to start Schedula in Native Python mode instead? (Y/N)
     set /p FALLBACK="> "
     if /i "!FALLBACK!"=="Y" (
-        call start.bat
+        call "%~dp0start.bat"
         exit /b 0
     )
     pause

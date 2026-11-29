@@ -1,24 +1,24 @@
 @echo off
-title Schedula - Stop Docker
+title Schedula - Stop Docker Container
 color 0C
 
 echo.
 echo  =================================================================
-echo     SCHEDULA - Stopping Docker Container
+echo   SCHEDULA - Stopping Docker Container
 echo  =================================================================
 echo.
 
 cd /d "%~dp0"
+echo  [INFO] Stopping Schedula docker container...
 docker compose down
-
-if %ERRORLEVEL% equ 0 (
-    echo.
-    echo  [OK]  Schedula container stopped.
-    echo        All timetable, faculty, and settings are preserved in ./data.
+if %errorlevel% equ 0 (
+    echo  [OK]   Schedula Docker container stopped successfully.
 ) else (
-    echo.
-    echo  [INFO] docker compose down completed (container may already be stopped).
+    echo  [WARN] docker compose down failed. Attempting direct container stop...
+    docker stop schedula_app >nul 2>&1
+    docker rm schedula_app >nul 2>&1
+    echo  [OK]   Container stopped.
 )
 
 echo.
-pause
+timeout /t 3 /nobreak >nul

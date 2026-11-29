@@ -1,3 +1,3 @@
 @echo off
-:: Schedula Launcher - forwards to start.bat
-call "%~dp0start.bat"
+:: Schedula Launcher - forwards all arguments to start.bat
+call "%~dp0start.bat" %*
