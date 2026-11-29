@@ -3439,5 +3439,152 @@
         }
       ]
     }
+  },
+  {
+    "id": "audit_99e78c4d",
+    "timestamp": "2026-11-28T21:05:09.370494",
+    "action": "TIMETABLE_AUTO_GENERATION",
+    "username": "admin",
+    "details": "Generated and published clash-free timetable with 132 lectures.",
+    "metadata": {}
+  },
+  {
+    "id": "audit_98cfddc2",
+    "timestamp": "2026-11-28T21:46:18.699118",
+    "action": "TIMETABLE_AUTO_GENERATION",
+    "username": "admin",
+    "details": "Generated and published clash-free timetable with 132 lectures.",
+    "metadata": {}
+  },
+  {
+    "id": "audit_f73e5542",
+    "timestamp": "2026-11-28T21:46:25.010613",
+    "action": "EXPLICIT_CLASH_OVERRIDE",
+    "username": "admin",
+    "details": "Admin explicitly authorized clash override for 'None' (Monday 09:15).",
+    "metadata": {
+      "id": "manual_004f5f1b",
+      "lecture_request_id": "manual_48d07d",
+      "subject_id": "sub_sy_dsa_lab",
+      "subject_name": null,
+      "year_id": null,
+      "division_id": "div_ty_b",
+      "division_name": null,
+      "batch_id": null,
+      "batch_name": null,
+      "faculty_id": "fac_03",
+      "faculty_name": null,
+      "room_id": "lab_204",
+      "room_name": null,
+      "day": "Monday",
+      "start_time": "09:15",
+      "end_time": "11:15",
+      "type": "Theory",
+      "duration_minutes": 60,
+      "student_capacity": 65,
+      "is_manual": true,
+      "manual_override": true,
+      "confirmed_clash_override": true
+    }
+  },
+  {
+    "id": "audit_2982ade6",
+    "timestamp": "2026-11-28T21:46:25.216222",
+    "action": "MANUAL_ENTRY_DELETED",
+    "username": "admin",
+    "details": "Admin deleted timetable lecture 'None'.",
+    "metadata": {
+      "id": "manual_004f5f1b",
+      "lecture_request_id": "manual_48d07d",
+      "subject_id": "sub_sy_dsa_lab",
+      "subject_name": null,
+      "year_id": null,
+      "division_id": "div_ty_b",
+      "division_name": null,
+      "batch_id": null,
+      "batch_name": null,
+      "faculty_id": "fac_03",
+      "faculty_name": null,
+      "room_id": "lab_204",
+      "room_name": null,
+      "day": "Monday",
+      "start_time": "09:15",
+      "end_time": "11:15",
+      "type": "Theory",
+      "duration_minutes": 60,
+      "student_capacity": 65,
+      "is_manual": true,
+      "manual_override": true,
+      "confirmed_clash_override": true
+    }
+  },
+  {
+    "id": "audit_ad3f5198",
+    "timestamp": "2026-11-28T21:46:41.884106",
+    "action": "PARALLEL_LAB_SCHEDULED",
+    "username": "admin",
+    "details": "Admin scheduled parallel practical labs for division 'Division A' batches [Batch A1, Batch A2] on Saturday 14:00.",
+    "metadata": {
+      "candidates": [
+        {
+          "id": "manual_42053691",
+          "lecture_request_id": "manual_lab_dc80d8",
+          "parallel_group_id": "pgrp_e29585fb",
+          "subject_id": "sub_sy_dsa_lab",
+          "subject_name": "Data Structures Lab",
+          "year_id": "SY",
+          "division_id": "div_sy_a",
+          "division_name": "Division A",
+          "batch_id": "batch_sy_a1",
+          "batch_name": "Batch A1",
+          "faculty_id": "fac_01",
+          "faculty_name": "Prof. Utkarsha Patil",
+          "room_id": "lab_204",
+          "room_name": "Software & Web Lab (Room 204)",
+          "day": "Saturday",
+          "start_time": "14:00",
+          "end_time": "16:00",
+          "type": "Practical",
+          "duration_minutes": 120,
+          "student_capacity": 33,
+          "is_manual": true,
+          "manual_override": true,
+          "confirmed_clash_override": true
+        },
+        {
+          "id": "manual_b1409319",
+          "lecture_request_id": "manual_lab_478365",
+          "parallel_group_id": "pgrp_e29585fb",
+          "subject_id": "sub_sy_dsa_lab",
+          "subject_name": "Data Structures Lab",
+          "year_id": "SY",
+          "division_id": "div_sy_a",
+          "division_name": "Division A",
+          "batch_id": "batch_sy_a2",
+          "batch_name": "Batch A2",
+          "faculty_id": "fac_02",
+          "faculty_name": "Dr. Rajesh Sharma",
+          "room_id": "lab_205",
+          "room_name": "Database & Systems Lab (Room 205)",
+          "day": "Saturday",
+          "start_time": "14:00",
+          "end_time": "16:00",
+          "type": "Practical",
+          "duration_minutes": 120,
+          "student_capacity": 32,
+          "is_manual": true,
+          "manual_override": true,
+          "confirmed_clash_override": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "audit_547a8f74",
+    "timestamp": "2026-11-29T23:02:26.300156",
+    "action": "TIMETABLE_AUTO_GENERATION",
+    "username": "admin",
+    "details": "Generated and published clash-free timetable with 132 lectures.",
+    "metadata": {}
   }
 ]
