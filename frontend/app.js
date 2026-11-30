@@ -4791,9 +4791,25 @@ function setupEventListeners() {
         }
       });
 
-      evtSource.addEventListener("complete", async (e) => {
+      evtSource.addEventListener("server_error", (e) => {
+        if (streamFinished) return;
         streamFinished = true;
-        evtSource.close();
+        try { evtSource.close(); } catch (_) {}
+        resetBtns();
+        hideTimetableLoadingBar();
+        if (livePanel) livePanel.classList.add("hidden");
+        try {
+          const resData = JSON.parse(e.data);
+          showBanner(resData.message || resData.error || "Timetable generation encountered a server error.", "danger");
+        } catch (_) {
+          showBanner("Timetable generation failed on server.", "danger");
+        }
+      });
+
+      evtSource.addEventListener("complete", async (e) => {
+        if (streamFinished) return;
+        streamFinished = true;
+        try { evtSource.close(); } catch (_) {}
         resetBtns();
 
         try {
@@ -4823,8 +4839,9 @@ function setupEventListeners() {
       });
 
       evtSource.addEventListener("intervention_required", (e) => {
+        if (streamFinished) return;
         streamFinished = true;
-        evtSource.close();
+        try { evtSource.close(); } catch (_) {}
         resetBtns();
         hideTimetableLoadingBar();
         if (livePanel) livePanel.classList.add("hidden");
@@ -4839,17 +4856,32 @@ function setupEventListeners() {
 
       evtSource.addEventListener("error", async (e) => {
         if (streamFinished) return;
-        evtSource.close();
-        console.warn("SSE connection error or closed, falling back to standard generation...");
+        if (evtSource.readyState === EventSource.CLOSED && streamFinished) return;
+        streamFinished = true;
+        try { evtSource.close(); } catch (_) {}
+
+        console.warn("SSE connection closed or unavailable, falling back to standard generation...");
         try {
-          const res = await fetch("/api/timetable/generate", { method: "POST" });
-          const data = await res.json();
+          const res = await fetch("/api/timetable/generate", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({}),
+          });
           resetBtns();
+
+          let data = {};
+          const text = await res.text();
+          try {
+            data = text ? JSON.parse(text) : {};
+          } catch (jsonErr) {
+            console.error("Non-JSON response from /api/timetable/generate:", text);
+            data = { error: `Server error (${res.status}): ${text.slice(0, 100) || "Empty response"}` };
+          }
 
           if (!res.ok) {
             hideTimetableLoadingBar();
             if (livePanel) livePanel.classList.add("hidden");
-            showBanner(data.error || "Timetable generation failed.", "danger");
+            showBanner(data.error || `Timetable generation failed (Status ${res.status}).`, "danger");
             return;
           }
 
@@ -4869,6 +4901,7 @@ function setupEventListeners() {
           hideTimetableLoadingBar();
           if (livePanel) livePanel.classList.add("hidden");
           console.error("Generation error:", err);
+          showBanner("Timetable generation failed. Please check server logs.", "danger");
           await refreshAllData();
         }
       });
@@ -4878,8 +4911,19 @@ function setupEventListeners() {
 
     // Fallback if EventSource not supported
     try {
-      const res = await fetch("/api/timetable/generate", { method: "POST" });
-      const data = await res.json();
+      const res = await fetch("/api/timetable/generate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({}),
+      });
+      const text = await res.text();
+      let data = {};
+      try {
+        data = text ? JSON.parse(text) : {};
+      } catch (_) {
+        data = { error: `Server error (${res.status})` };
+      }
+
       if (btn) {
         btn.disabled = false;
         btn.textContent = origText;

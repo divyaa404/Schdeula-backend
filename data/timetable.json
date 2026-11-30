@@ -1,7 +1,7 @@
 {
   "entries": [
     {
-      "id": "entry_439f2e77",
+      "id": "entry_2d702eb6",
       "lecture_request_id": "req_sub_sy_dsa_lab_div_sy_a_batch_sy_a1_lec1",
       "subject_id": "sub_sy_dsa_lab",
       "subject_name": "Data Structures Lab",
@@ -22,7 +22,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "09:15",
       "end_time": "11:15",
@@ -32,7 +32,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_1f7ea1c7",
+      "id": "entry_8d8443b3",
       "lecture_request_id": "req_sub_sy_dbms_lab_div_sy_a_batch_sy_a2_lec1",
       "subject_id": "sub_sy_dbms_lab",
       "subject_name": "DBMS Lab",
@@ -53,7 +53,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "09:15",
       "end_time": "11:15",
@@ -63,7 +63,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_8fe87596",
+      "id": "entry_030a1b18",
       "lecture_request_id": "req_sub_sy_dsa_lab_div_sy_a_batch_sy_a2_lec1",
       "subject_id": "sub_sy_dsa_lab",
       "subject_name": "Data Structures Lab",
@@ -84,7 +84,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "09:15",
       "end_time": "11:15",
@@ -94,7 +94,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_66f5c12d",
+      "id": "entry_a36812c3",
       "lecture_request_id": "req_sub_sy_dbms_lab_div_sy_a_batch_sy_a1_lec1",
       "subject_id": "sub_sy_dbms_lab",
       "subject_name": "DBMS Lab",
@@ -115,7 +115,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "09:15",
       "end_time": "11:15",
@@ -125,7 +125,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_cfbd402f",
+      "id": "entry_ab424523",
       "lecture_request_id": "req_sub_sy_dsa_lab_div_sy_b_batch_sy_b1_lec1",
       "subject_id": "sub_sy_dsa_lab",
       "subject_name": "Data Structures Lab",
@@ -146,7 +146,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "11:15",
       "end_time": "13:15",
@@ -156,7 +156,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_7d0fcc0a",
+      "id": "entry_e6580b51",
       "lecture_request_id": "req_sub_sy_dbms_lab_div_sy_b_batch_sy_b2_lec1",
       "subject_id": "sub_sy_dbms_lab",
       "subject_name": "DBMS Lab",
@@ -177,7 +177,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "11:15",
       "end_time": "13:15",
@@ -187,7 +187,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_389fc087",
+      "id": "entry_70e1b3d1",
       "lecture_request_id": "req_sub_sy_dsa_lab_div_sy_b_batch_sy_b2_lec1",
       "subject_id": "sub_sy_dsa_lab",
       "subject_name": "Data Structures Lab",
@@ -208,7 +208,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "11:15",
       "end_time": "13:15",
@@ -218,7 +218,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_8a260ffb",
+      "id": "entry_72447993",
       "lecture_request_id": "req_sub_sy_dbms_lab_div_sy_b_batch_sy_b1_lec1",
       "subject_id": "sub_sy_dbms_lab",
       "subject_name": "DBMS Lab",
@@ -239,7 +239,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "11:15",
       "end_time": "13:15",
@@ -249,7 +249,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_370dc09a",
+      "id": "entry_c038db4f",
       "lecture_request_id": "req_sub_sy_dsa_lab_div_sy_c_batch_sy_c1_lec1",
       "subject_id": "sub_sy_dsa_lab",
       "subject_name": "Data Structures Lab",
@@ -270,7 +270,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "13:45",
       "end_time": "15:45",
@@ -280,7 +280,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_c3f54559",
+      "id": "entry_72ee3c99",
       "lecture_request_id": "req_sub_sy_dbms_lab_div_sy_c_batch_sy_c2_lec1",
       "subject_id": "sub_sy_dbms_lab",
       "subject_name": "DBMS Lab",
@@ -301,7 +301,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "13:45",
       "end_time": "15:45",
@@ -311,7 +311,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_036b0125",
+      "id": "entry_e906f346",
       "lecture_request_id": "req_sub_sy_dsa_lab_div_sy_c_batch_sy_c2_lec1",
       "subject_id": "sub_sy_dsa_lab",
       "subject_name": "Data Structures Lab",
@@ -332,7 +332,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "13:45",
       "end_time": "15:45",
@@ -342,7 +342,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_d7d1b4c6",
+      "id": "entry_c97aebb0",
       "lecture_request_id": "req_sub_sy_dbms_lab_div_sy_c_batch_sy_c1_lec1",
       "subject_id": "sub_sy_dbms_lab",
       "subject_name": "DBMS Lab",
@@ -363,7 +363,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "13:45",
       "end_time": "15:45",
@@ -373,7 +373,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_9388b5da",
+      "id": "entry_23043287",
       "lecture_request_id": "req_sub_ty_cn_lab_div_ty_a_batch_ty_a1_lec1",
       "subject_id": "sub_ty_cn_lab",
       "subject_name": "Computer Networks Lab",
@@ -394,7 +394,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "09:15",
       "end_time": "11:15",
@@ -404,7 +404,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_8da9bdfe",
+      "id": "entry_968644ba",
       "lecture_request_id": "req_sub_ty_os_lab_div_ty_a_batch_ty_a2_lec1",
       "subject_id": "sub_ty_os_lab",
       "subject_name": "Operating Systems Lab",
@@ -425,7 +425,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "09:15",
       "end_time": "11:15",
@@ -435,7 +435,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_e3b063e1",
+      "id": "entry_057d807e",
       "lecture_request_id": "req_sub_ty_cn_lab_div_ty_a_batch_ty_a2_lec1",
       "subject_id": "sub_ty_cn_lab",
       "subject_name": "Computer Networks Lab",
@@ -456,7 +456,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "09:15",
       "end_time": "11:15",
@@ -466,7 +466,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_d5581116",
+      "id": "entry_913e9649",
       "lecture_request_id": "req_sub_ty_os_lab_div_ty_a_batch_ty_a1_lec1",
       "subject_id": "sub_ty_os_lab",
       "subject_name": "Operating Systems Lab",
@@ -487,7 +487,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "09:15",
       "end_time": "11:15",
@@ -497,7 +497,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_573cfdd1",
+      "id": "entry_6f390b3f",
       "lecture_request_id": "req_sub_ty_cn_lab_div_ty_b_batch_ty_b1_lec1",
       "subject_id": "sub_ty_cn_lab",
       "subject_name": "Computer Networks Lab",
@@ -518,7 +518,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "11:15",
       "end_time": "13:15",
@@ -528,7 +528,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_a38ac993",
+      "id": "entry_827075be",
       "lecture_request_id": "req_sub_ty_os_lab_div_ty_b_batch_ty_b2_lec1",
       "subject_id": "sub_ty_os_lab",
       "subject_name": "Operating Systems Lab",
@@ -549,7 +549,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "11:15",
       "end_time": "13:15",
@@ -559,7 +559,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_e11bacf6",
+      "id": "entry_09df6e10",
       "lecture_request_id": "req_sub_ty_cn_lab_div_ty_b_batch_ty_b2_lec1",
       "subject_id": "sub_ty_cn_lab",
       "subject_name": "Computer Networks Lab",
@@ -580,7 +580,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "11:15",
       "end_time": "13:15",
@@ -590,7 +590,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_2cc39045",
+      "id": "entry_e75ea14b",
       "lecture_request_id": "req_sub_ty_os_lab_div_ty_b_batch_ty_b1_lec1",
       "subject_id": "sub_ty_os_lab",
       "subject_name": "Operating Systems Lab",
@@ -611,7 +611,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "11:15",
       "end_time": "13:15",
@@ -621,7 +621,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_d4fe6a61",
+      "id": "entry_1f3d7711",
       "lecture_request_id": "req_sub_ty_cn_lab_div_ty_c_batch_ty_c1_lec1",
       "subject_id": "sub_ty_cn_lab",
       "subject_name": "Computer Networks Lab",
@@ -642,7 +642,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "09:15",
       "end_time": "11:15",
@@ -652,7 +652,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_fab579e7",
+      "id": "entry_57846a83",
       "lecture_request_id": "req_sub_ty_os_lab_div_ty_c_batch_ty_c2_lec1",
       "subject_id": "sub_ty_os_lab",
       "subject_name": "Operating Systems Lab",
@@ -673,7 +673,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "09:15",
       "end_time": "11:15",
@@ -683,7 +683,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_42944073",
+      "id": "entry_0d5e2472",
       "lecture_request_id": "req_sub_ty_cn_lab_div_ty_c_batch_ty_c2_lec1",
       "subject_id": "sub_ty_cn_lab",
       "subject_name": "Computer Networks Lab",
@@ -704,7 +704,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "09:15",
       "end_time": "11:15",
@@ -714,7 +714,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_d21bf284",
+      "id": "entry_eb5c3388",
       "lecture_request_id": "req_sub_ty_os_lab_div_ty_c_batch_ty_c1_lec1",
       "subject_id": "sub_ty_os_lab",
       "subject_name": "Operating Systems Lab",
@@ -735,7 +735,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "09:15",
       "end_time": "11:15",
@@ -745,7 +745,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_dc3d1eca",
+      "id": "entry_eccddc52",
       "lecture_request_id": "req_sub_sy_oop_div_sy_c_lec1",
       "subject_id": "sub_sy_oop",
       "subject_name": "Object Oriented Programming (Java)",
@@ -766,7 +766,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -776,7 +776,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_0c30362d",
+      "id": "entry_2622a103",
       "lecture_request_id": "req_sub_sy_dsa_div_sy_a_lec1",
       "subject_id": "sub_sy_dsa",
       "subject_name": "Data Structures & Analysis",
@@ -797,7 +797,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -807,7 +807,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_8fe08a67",
+      "id": "entry_3080ed4f",
       "lecture_request_id": "req_sub_sy_dsa_div_sy_b_lec1",
       "subject_id": "sub_sy_dsa",
       "subject_name": "Data Structures & Analysis",
@@ -828,7 +828,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -838,7 +838,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_85deb48d",
+      "id": "entry_746b2358",
       "lecture_request_id": "req_sub_ty_toc_div_ty_a_lec1",
       "subject_id": "sub_ty_toc",
       "subject_name": "Theory of Computation",
@@ -859,17 +859,17 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
-      "day": "Tuesday",
-      "start_time": "16:15",
-      "end_time": "17:15",
+      "cluster_id": null,
+      "day": "Wednesday",
+      "start_time": "09:15",
+      "end_time": "10:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_b3f8d083",
+      "id": "entry_53a8f960",
       "lecture_request_id": "req_sub_ty_toc_div_ty_b_lec1",
       "subject_id": "sub_ty_toc",
       "subject_name": "Theory of Computation",
@@ -890,17 +890,17 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
-      "day": "Monday",
-      "start_time": "09:15",
-      "end_time": "10:15",
+      "cluster_id": null,
+      "day": "Wednesday",
+      "start_time": "10:15",
+      "end_time": "11:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_0ee8c0c1",
+      "id": "entry_d05f820a",
       "lecture_request_id": "req_sub_ty_toc_div_ty_c_lec1",
       "subject_id": "sub_ty_toc",
       "subject_name": "Theory of Computation",
@@ -921,17 +921,17 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
-      "day": "Wednesday",
-      "start_time": "14:15",
-      "end_time": "15:15",
+      "cluster_id": null,
+      "day": "Monday",
+      "start_time": "09:15",
+      "end_time": "10:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_05054ed3",
+      "id": "entry_27355725",
       "lecture_request_id": "req_sub_sy_oop_div_sy_b_lec1",
       "subject_id": "sub_sy_oop",
       "subject_name": "Object Oriented Programming (Java)",
@@ -952,7 +952,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -962,7 +962,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_b719960e",
+      "id": "entry_8529da15",
       "lecture_request_id": "req_sub_sy_oop_div_sy_a_lec1",
       "subject_id": "sub_sy_oop",
       "subject_name": "Object Oriented Programming (Java)",
@@ -983,7 +983,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -993,7 +993,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_698a8a59",
+      "id": "entry_7d211f42",
       "lecture_request_id": "req_sub_sy_dsa_div_sy_c_lec1",
       "subject_id": "sub_sy_dsa",
       "subject_name": "Data Structures & Analysis",
@@ -1014,17 +1014,17 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
-      "day": "Monday",
-      "start_time": "12:15",
-      "end_time": "13:15",
+      "cluster_id": null,
+      "day": "Thursday",
+      "start_time": "11:15",
+      "end_time": "12:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_1b3ec572",
+      "id": "entry_934f89f2",
       "lecture_request_id": "req_sub_sy_dbms_div_sy_c_lec1",
       "subject_id": "sub_sy_dbms",
       "subject_name": "Database Management Systems",
@@ -1045,7 +1045,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -1055,7 +1055,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_e9f2c101",
+      "id": "entry_bd51d697",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_b_egrp_ds_1_lec1",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1067,7 +1067,7 @@
       "faculty_id": "fac_05",
       "faculty_name": "Prof. Neha Kulkarni",
       "room_id": "room_306",
-      "room_name": "Elective Room 306",
+      "room_name": "room_306",
       "fixed_room_id": "room_306",
       "fixed_room_name": "room_306",
       "is_elective": true,
@@ -1076,17 +1076,17 @@
       "elective_group_name": "Applied Data Science",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
-      "day": "Thursday",
-      "start_time": "09:15",
-      "end_time": "10:15",
+      "cluster_id": null,
+      "day": "Wednesday",
+      "start_time": "13:45",
+      "end_time": "14:45",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 35,
       "is_manual": false
     },
     {
-      "id": "entry_e2eadc24",
+      "id": "entry_35a95860",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_b_egrp_cyber_1_lec1",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1107,7 +1107,7 @@
       "elective_group_name": "Cyber Defense",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -1117,7 +1117,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_8566f216",
+      "id": "entry_7e81fcce",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_b_egrp_ai_1_lec1",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1138,7 +1138,7 @@
       "elective_group_name": "AI & Cloud Systems",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -1148,7 +1148,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_86714e7c",
+      "id": "entry_b994cb35",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_a_egrp_ds_1_lec1",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1169,7 +1169,7 @@
       "elective_group_name": "Applied Data Science",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -1179,7 +1179,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_3843bd72",
+      "id": "entry_bd4036dd",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_a_egrp_cyber_1_lec1",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1200,7 +1200,7 @@
       "elective_group_name": "Cyber Defense",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -1210,7 +1210,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_a3a21b8c",
+      "id": "entry_043a466f",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_a_egrp_ai_1_lec1",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1231,7 +1231,7 @@
       "elective_group_name": "AI & Cloud Systems",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -1241,7 +1241,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_ebe98656",
+      "id": "entry_61f0a82e",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_c_egrp_ds_1_lec1",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1262,7 +1262,7 @@
       "elective_group_name": "Applied Data Science",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -1272,7 +1272,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_d8ff643c",
+      "id": "entry_5fdd74bd",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_c_egrp_cyber_1_lec1",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1293,7 +1293,7 @@
       "elective_group_name": "Cyber Defense",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -1303,7 +1303,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_55a6acd6",
+      "id": "entry_df3337d8",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_c_egrp_ai_1_lec1",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1324,7 +1324,7 @@
       "elective_group_name": "AI & Cloud Systems",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -1334,7 +1334,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_5538a3dd",
+      "id": "entry_171b0af7",
       "lecture_request_id": "req_sub_sy_oop_div_sy_c_lec2",
       "subject_id": "sub_sy_oop",
       "subject_name": "Object Oriented Programming (Java)",
@@ -1355,7 +1355,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -1365,7 +1365,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_3068edea",
+      "id": "entry_b6c606c2",
       "lecture_request_id": "req_sub_sy_dsa_div_sy_a_lec2",
       "subject_id": "sub_sy_dsa",
       "subject_name": "Data Structures & Analysis",
@@ -1386,17 +1386,17 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
-      "day": "Monday",
-      "start_time": "16:15",
-      "end_time": "17:15",
+      "cluster_id": null,
+      "day": "Friday",
+      "start_time": "09:15",
+      "end_time": "10:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_8319852a",
+      "id": "entry_fbb58fd2",
       "lecture_request_id": "req_sub_sy_dsa_div_sy_b_lec2",
       "subject_id": "sub_sy_dsa",
       "subject_name": "Data Structures & Analysis",
@@ -1417,17 +1417,17 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
-      "day": "Tuesday",
-      "start_time": "16:15",
-      "end_time": "17:15",
+      "cluster_id": null,
+      "day": "Friday",
+      "start_time": "10:15",
+      "end_time": "11:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_4303b674",
+      "id": "entry_dd8d7c32",
       "lecture_request_id": "req_sub_ty_toc_div_ty_b_lec2",
       "subject_id": "sub_ty_toc",
       "subject_name": "Theory of Computation",
@@ -1448,17 +1448,17 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
-      "day": "Wednesday",
-      "start_time": "10:15",
-      "end_time": "11:15",
+      "cluster_id": null,
+      "day": "Friday",
+      "start_time": "09:15",
+      "end_time": "10:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_42f9f114",
+      "id": "entry_71672240",
       "lecture_request_id": "req_sub_ty_se_div_ty_b_lec1",
       "subject_id": "sub_ty_se",
       "subject_name": "Software Engineering",
@@ -1479,7 +1479,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -1489,7 +1489,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_94d727d4",
+      "id": "entry_6ff8f496",
       "lecture_request_id": "req_sub_ty_toc_div_ty_a_lec2",
       "subject_id": "sub_ty_toc",
       "subject_name": "Theory of Computation",
@@ -1510,7 +1510,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "14:45",
       "end_time": "15:45",
@@ -1520,7 +1520,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_472d456a",
+      "id": "entry_f3df320e",
       "lecture_request_id": "req_sub_ty_se_div_ty_a_lec1",
       "subject_id": "sub_ty_se",
       "subject_name": "Software Engineering",
@@ -1541,7 +1541,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -1551,7 +1551,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_c16a3c6a",
+      "id": "entry_98be8e62",
       "lecture_request_id": "req_sub_sy_dsgt_div_sy_c_lec1",
       "subject_id": "sub_sy_dsgt",
       "subject_name": "Discrete Mathematics",
@@ -1572,7 +1572,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -1582,7 +1582,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_458c51da",
+      "id": "entry_7bbf84b1",
       "lecture_request_id": "req_sub_sy_dsgt_div_sy_a_lec1",
       "subject_id": "sub_sy_dsgt",
       "subject_name": "Discrete Mathematics",
@@ -1593,8 +1593,8 @@
       "batch_name": null,
       "faculty_id": "fac_06",
       "faculty_name": "Prof. Rohan Joshi",
-      "room_id": "room_202",
-      "room_name": "Classroom 202 (SY-B)",
+      "room_id": "room_201",
+      "room_name": "Classroom 201 (SY-A)",
       "fixed_room_id": null,
       "fixed_room_name": null,
       "is_elective": false,
@@ -1603,17 +1603,17 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
-      "start_time": "14:15",
-      "end_time": "15:15",
+      "start_time": "12:15",
+      "end_time": "13:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_c89f138c",
+      "id": "entry_926966df",
       "lecture_request_id": "req_sub_sy_dsgt_div_sy_b_lec1",
       "subject_id": "sub_sy_dsgt",
       "subject_name": "Discrete Mathematics",
@@ -1634,7 +1634,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -1644,7 +1644,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_295cb1e2",
+      "id": "entry_67739709",
       "lecture_request_id": "req_sub_ty_toc_div_ty_c_lec2",
       "subject_id": "sub_ty_toc",
       "subject_name": "Theory of Computation",
@@ -1665,17 +1665,17 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
-      "day": "Monday",
-      "start_time": "10:15",
-      "end_time": "11:15",
+      "cluster_id": null,
+      "day": "Friday",
+      "start_time": "11:15",
+      "end_time": "12:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_3b7a9e8e",
+      "id": "entry_b5493971",
       "lecture_request_id": "req_sub_ty_se_div_ty_c_lec1",
       "subject_id": "sub_ty_se",
       "subject_name": "Software Engineering",
@@ -1696,17 +1696,17 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
-      "day": "Thursday",
-      "start_time": "15:15",
-      "end_time": "16:15",
+      "cluster_id": null,
+      "day": "Monday",
+      "start_time": "10:15",
+      "end_time": "11:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_92c0dd9d",
+      "id": "entry_5a440d45",
       "lecture_request_id": "req_sub_sy_oop_div_sy_b_lec2",
       "subject_id": "sub_sy_oop",
       "subject_name": "Object Oriented Programming (Java)",
@@ -1727,7 +1727,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -1737,7 +1737,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_f5a3eb70",
+      "id": "entry_ad268e97",
       "lecture_request_id": "req_sub_sy_oop_div_sy_a_lec2",
       "subject_id": "sub_sy_oop",
       "subject_name": "Object Oriented Programming (Java)",
@@ -1758,7 +1758,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -1768,7 +1768,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_cd2abf04",
+      "id": "entry_7f46bd97",
       "lecture_request_id": "req_sub_sy_dsa_div_sy_c_lec2",
       "subject_id": "sub_sy_dsa",
       "subject_name": "Data Structures & Analysis",
@@ -1789,17 +1789,17 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
-      "day": "Tuesday",
-      "start_time": "12:15",
-      "end_time": "13:15",
+      "cluster_id": null,
+      "day": "Wednesday",
+      "start_time": "10:15",
+      "end_time": "11:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_efab58ed",
+      "id": "entry_d6f392c6",
       "lecture_request_id": "req_sub_sy_dbms_div_sy_c_lec2",
       "subject_id": "sub_sy_dbms",
       "subject_name": "Database Management Systems",
@@ -1820,7 +1820,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -1830,7 +1830,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_ba1fe101",
+      "id": "entry_2cc4ab0a",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_b_egrp_ds_1_lec2",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1851,7 +1851,7 @@
       "elective_group_name": "Applied Data Science",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -1861,7 +1861,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_e7eabfb8",
+      "id": "entry_6915d10d",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_b_egrp_cyber_1_lec2",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1882,7 +1882,7 @@
       "elective_group_name": "Cyber Defense",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -1892,7 +1892,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_2f1f9366",
+      "id": "entry_6d1fff6f",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_b_egrp_ai_1_lec2",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1913,7 +1913,7 @@
       "elective_group_name": "AI & Cloud Systems",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -1923,7 +1923,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_6f4a9eab",
+      "id": "entry_f3c31744",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_a_egrp_ds_1_lec2",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1944,7 +1944,7 @@
       "elective_group_name": "Applied Data Science",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -1954,7 +1954,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_8030aef3",
+      "id": "entry_3563bc8a",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_a_egrp_cyber_1_lec2",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -1975,7 +1975,7 @@
       "elective_group_name": "Cyber Defense",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -1985,7 +1985,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_94753729",
+      "id": "entry_9a2a7601",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_a_egrp_ai_1_lec2",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -2006,7 +2006,7 @@
       "elective_group_name": "AI & Cloud Systems",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -2016,7 +2016,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_ea817578",
+      "id": "entry_0970dd49",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_c_egrp_ds_1_lec2",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -2037,7 +2037,7 @@
       "elective_group_name": "Applied Data Science",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -2047,7 +2047,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_b4abd8ab",
+      "id": "entry_f4ed8d46",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_c_egrp_cyber_1_lec2",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -2068,7 +2068,7 @@
       "elective_group_name": "Cyber Defense",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -2078,7 +2078,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_20bc2d84",
+      "id": "entry_ffa25852",
       "lecture_request_id": "req_sub_ty_mdm_div_ty_c_egrp_ai_1_lec2",
       "subject_id": "sub_ty_mdm",
       "subject_name": "MDM",
@@ -2099,7 +2099,7 @@
       "elective_group_name": "AI & Cloud Systems",
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -2109,7 +2109,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_5f123cbe",
+      "id": "entry_9132bdab",
       "lecture_request_id": "req_sub_sy_dbms_div_sy_b_lec1",
       "subject_id": "sub_sy_dbms",
       "subject_name": "Database Management Systems",
@@ -2130,7 +2130,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -2140,7 +2140,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_3a174944",
+      "id": "entry_e796f1c7",
       "lecture_request_id": "req_sub_sy_dbms_div_sy_a_lec1",
       "subject_id": "sub_sy_dbms",
       "subject_name": "Database Management Systems",
@@ -2161,7 +2161,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -2171,7 +2171,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_0a050781",
+      "id": "entry_5ac34d37",
       "lecture_request_id": "req_sub_sy_oop_div_sy_c_lec3",
       "subject_id": "sub_sy_oop",
       "subject_name": "Object Oriented Programming (Java)",
@@ -2192,7 +2192,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -2202,7 +2202,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_51e3801d",
+      "id": "entry_f69389e1",
       "lecture_request_id": "req_sub_sy_dsa_div_sy_b_lec3",
       "subject_id": "sub_sy_dsa",
       "subject_name": "Data Structures & Analysis",
@@ -2223,7 +2223,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -2233,7 +2233,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_a0fbf018",
+      "id": "entry_af40703b",
       "lecture_request_id": "req_sub_sy_dsa_div_sy_a_lec3",
       "subject_id": "sub_sy_dsa",
       "subject_name": "Data Structures & Analysis",
@@ -2254,7 +2254,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -2264,7 +2264,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_0e4f6199",
+      "id": "entry_cddce3b5",
       "lecture_request_id": "req_sub_ty_toc_div_ty_b_lec3",
       "subject_id": "sub_ty_toc",
       "subject_name": "Theory of Computation",
@@ -2285,7 +2285,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -2295,7 +2295,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_ef8d1770",
+      "id": "entry_298c2283",
       "lecture_request_id": "req_sub_ty_se_div_ty_b_lec2",
       "subject_id": "sub_ty_se",
       "subject_name": "Software Engineering",
@@ -2316,7 +2316,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -2326,7 +2326,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_cc3251ff",
+      "id": "entry_27e4798f",
       "lecture_request_id": "req_sub_ty_toc_div_ty_a_lec3",
       "subject_id": "sub_ty_toc",
       "subject_name": "Theory of Computation",
@@ -2347,17 +2347,17 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
-      "day": "Thursday",
-      "start_time": "14:15",
-      "end_time": "15:15",
+      "cluster_id": null,
+      "day": "Friday",
+      "start_time": "13:45",
+      "end_time": "14:45",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_16a1c293",
+      "id": "entry_2c1d9da6",
       "lecture_request_id": "req_sub_ty_toc_div_ty_c_lec3",
       "subject_id": "sub_ty_toc",
       "subject_name": "Theory of Computation",
@@ -2378,7 +2378,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -2388,7 +2388,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_5ecbe78a",
+      "id": "entry_ea2a1919",
       "lecture_request_id": "req_sub_ty_se_div_ty_c_lec2",
       "subject_id": "sub_ty_se",
       "subject_name": "Software Engineering",
@@ -2399,8 +2399,8 @@
       "batch_name": null,
       "faculty_id": "fac_01",
       "faculty_name": "Prof. Utkarsha Patil",
-      "room_id": "room_303",
-      "room_name": "Classroom 303 (TY-C)",
+      "room_id": "room_302",
+      "room_name": "Classroom 302 (TY-B)",
       "fixed_room_id": null,
       "fixed_room_name": null,
       "is_elective": false,
@@ -2409,17 +2409,17 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
-      "day": "Wednesday",
-      "start_time": "12:15",
-      "end_time": "13:15",
+      "cluster_id": null,
+      "day": "Friday",
+      "start_time": "10:15",
+      "end_time": "11:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_b088d6f6",
+      "id": "entry_0fa08505",
       "lecture_request_id": "req_sub_ty_se_div_ty_a_lec2",
       "subject_id": "sub_ty_se",
       "subject_name": "Software Engineering",
@@ -2440,17 +2440,17 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
-      "day": "Monday",
-      "start_time": "14:15",
-      "end_time": "15:15",
+      "cluster_id": null,
+      "day": "Friday",
+      "start_time": "09:15",
+      "end_time": "10:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_78ded74e",
+      "id": "entry_161067d8",
       "lecture_request_id": "req_sub_sy_dsgt_div_sy_b_lec2",
       "subject_id": "sub_sy_dsgt",
       "subject_name": "Discrete Mathematics",
@@ -2471,7 +2471,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -2481,7 +2481,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_0ab8192b",
+      "id": "entry_e9b74780",
       "lecture_request_id": "req_sub_sy_dsgt_div_sy_c_lec2",
       "subject_id": "sub_sy_dsgt",
       "subject_name": "Discrete Mathematics",
@@ -2502,7 +2502,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "15:45",
       "end_time": "16:45",
@@ -2512,7 +2512,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_bce0b5fa",
+      "id": "entry_a39e2098",
       "lecture_request_id": "req_sub_sy_dsgt_div_sy_a_lec2",
       "subject_id": "sub_sy_dsgt",
       "subject_name": "Discrete Mathematics",
@@ -2533,7 +2533,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "14:45",
       "end_time": "15:45",
@@ -2543,7 +2543,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_af4858a3",
+      "id": "entry_c7fe8175",
       "lecture_request_id": "req_sub_sy_oop_div_sy_a_lec3",
       "subject_id": "sub_sy_oop",
       "subject_name": "Object Oriented Programming (Java)",
@@ -2564,7 +2564,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -2574,7 +2574,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_0c5fd03c",
+      "id": "entry_be4724a5",
       "lecture_request_id": "req_sub_sy_oop_div_sy_b_lec3",
       "subject_id": "sub_sy_oop",
       "subject_name": "Object Oriented Programming (Java)",
@@ -2595,7 +2595,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -2605,7 +2605,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_0e1417b7",
+      "id": "entry_68f67a68",
       "lecture_request_id": "req_sub_sy_dsa_div_sy_c_lec3",
       "subject_id": "sub_sy_dsa",
       "subject_name": "Data Structures & Analysis",
@@ -2626,7 +2626,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -2636,7 +2636,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_d8a6e10b",
+      "id": "entry_19c37ef2",
       "lecture_request_id": "req_sub_sy_dbms_div_sy_c_lec3",
       "subject_id": "sub_sy_dbms",
       "subject_name": "Database Management Systems",
@@ -2657,7 +2657,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "13:45",
       "end_time": "14:45",
@@ -2667,7 +2667,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_e661faf5",
+      "id": "entry_a3503ecf",
       "lecture_request_id": "req_sub_sy_dbms_div_sy_b_lec2",
       "subject_id": "sub_sy_dbms",
       "subject_name": "Database Management Systems",
@@ -2688,7 +2688,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -2698,7 +2698,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_b9177f17",
+      "id": "entry_bb1d2b5b",
       "lecture_request_id": "req_sub_sy_dbms_div_sy_a_lec2",
       "subject_id": "sub_sy_dbms",
       "subject_name": "Database Management Systems",
@@ -2719,7 +2719,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -2729,7 +2729,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_2c3752a9",
+      "id": "entry_9bdc85a4",
       "lecture_request_id": "req_sub_sy_dsgt_div_sy_b_lec3",
       "subject_id": "sub_sy_dsgt",
       "subject_name": "Discrete Mathematics",
@@ -2750,7 +2750,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "13:45",
       "end_time": "14:45",
@@ -2760,7 +2760,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_c29af589",
+      "id": "entry_b15f7d9e",
       "lecture_request_id": "req_sub_sy_dsgt_div_sy_a_lec3",
       "subject_id": "sub_sy_dsgt",
       "subject_name": "Discrete Mathematics",
@@ -2781,7 +2781,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -2791,7 +2791,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_bb940667",
+      "id": "entry_f3a71646",
       "lecture_request_id": "req_sub_ty_cn_div_ty_a_lec1",
       "subject_id": "sub_ty_cn",
       "subject_name": "Computer Networks",
@@ -2812,7 +2812,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -2822,7 +2822,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_4af43ee9",
+      "id": "entry_f07671f4",
       "lecture_request_id": "req_sub_ty_os_div_ty_a_lec1",
       "subject_id": "sub_ty_os",
       "subject_name": "Operating Systems",
@@ -2843,7 +2843,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -2853,7 +2853,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_87a0ef0f",
+      "id": "entry_42716af2",
       "lecture_request_id": "req_sub_ty_se_div_ty_b_lec3",
       "subject_id": "sub_ty_se",
       "subject_name": "Software Engineering",
@@ -2874,7 +2874,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -2884,7 +2884,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_9157a1dc",
+      "id": "entry_fa098106",
       "lecture_request_id": "req_sub_ty_cn_div_ty_b_lec1",
       "subject_id": "sub_ty_cn",
       "subject_name": "Computer Networks",
@@ -2905,7 +2905,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -2915,7 +2915,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_d0aed5b5",
+      "id": "entry_8645242e",
       "lecture_request_id": "req_sub_ty_os_div_ty_b_lec1",
       "subject_id": "sub_ty_os",
       "subject_name": "Operating Systems",
@@ -2936,7 +2936,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "13:45",
       "end_time": "14:45",
@@ -2946,7 +2946,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_63e3ce14",
+      "id": "entry_c5b3558b",
       "lecture_request_id": "req_sub_ty_os_div_ty_c_lec1",
       "subject_id": "sub_ty_os",
       "subject_name": "Operating Systems",
@@ -2967,7 +2967,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -2977,7 +2977,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_949d9994",
+      "id": "entry_2507cd9a",
       "lecture_request_id": "req_sub_ty_cn_div_ty_c_lec1",
       "subject_id": "sub_ty_cn",
       "subject_name": "Computer Networks",
@@ -2998,7 +2998,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -3008,7 +3008,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_539a7708",
+      "id": "entry_914d40eb",
       "lecture_request_id": "req_sub_sy_dsgt_div_sy_c_lec3",
       "subject_id": "sub_sy_dsgt",
       "subject_name": "Discrete Mathematics",
@@ -3029,7 +3029,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -3039,7 +3039,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_4a7bcd0a",
+      "id": "entry_47af2e27",
       "lecture_request_id": "req_sub_ty_se_div_ty_a_lec3",
       "subject_id": "sub_ty_se",
       "subject_name": "Software Engineering",
@@ -3060,7 +3060,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -3070,7 +3070,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_a3b0162e",
+      "id": "entry_b7ffc63b",
       "lecture_request_id": "req_sub_ty_se_div_ty_c_lec3",
       "subject_id": "sub_ty_se",
       "subject_name": "Software Engineering",
@@ -3091,7 +3091,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -3101,7 +3101,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_38e0188b",
+      "id": "entry_17bd8bdf",
       "lecture_request_id": "req_sub_sy_dbms_div_sy_b_lec3",
       "subject_id": "sub_sy_dbms",
       "subject_name": "Database Management Systems",
@@ -3122,7 +3122,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -3132,7 +3132,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_a4efe465",
+      "id": "entry_9dcdcb4b",
       "lecture_request_id": "req_sub_sy_dbms_div_sy_a_lec3",
       "subject_id": "sub_sy_dbms",
       "subject_name": "Database Management Systems",
@@ -3153,7 +3153,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -3163,7 +3163,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_02c5f6eb",
+      "id": "entry_0e4f0b7a",
       "lecture_request_id": "req_sub_ty_cn_div_ty_b_lec2",
       "subject_id": "sub_ty_cn",
       "subject_name": "Computer Networks",
@@ -3184,7 +3184,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "13:45",
       "end_time": "14:45",
@@ -3194,7 +3194,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_24f25f9b",
+      "id": "entry_299d34ae",
       "lecture_request_id": "req_sub_ty_os_div_ty_b_lec2",
       "subject_id": "sub_ty_os",
       "subject_name": "Operating Systems",
@@ -3215,7 +3215,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "14:45",
       "end_time": "15:45",
@@ -3225,7 +3225,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_b2096c49",
+      "id": "entry_43b0605b",
       "lecture_request_id": "req_sub_ty_os_div_ty_a_lec2",
       "subject_id": "sub_ty_os",
       "subject_name": "Operating Systems",
@@ -3246,7 +3246,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "13:45",
       "end_time": "14:45",
@@ -3256,7 +3256,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_6adae410",
+      "id": "entry_ef992f5d",
       "lecture_request_id": "req_sub_ty_os_div_ty_c_lec2",
       "subject_id": "sub_ty_os",
       "subject_name": "Operating Systems",
@@ -3277,7 +3277,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -3287,7 +3287,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_4f71d01a",
+      "id": "entry_a3376b40",
       "lecture_request_id": "req_sub_ty_cn_div_ty_a_lec2",
       "subject_id": "sub_ty_cn",
       "subject_name": "Computer Networks",
@@ -3308,7 +3308,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -3318,7 +3318,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_49c640ed",
+      "id": "entry_872a6aac",
       "lecture_request_id": "req_sub_ty_cn_div_ty_c_lec2",
       "subject_id": "sub_ty_cn",
       "subject_name": "Computer Networks",
@@ -3339,7 +3339,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -3349,7 +3349,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_b3ab2e1b",
+      "id": "entry_999c51b0",
       "lecture_request_id": "req_sub_ty_os_div_ty_a_lec3",
       "subject_id": "sub_ty_os",
       "subject_name": "Operating Systems",
@@ -3370,7 +3370,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -3380,7 +3380,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_e3522ad0",
+      "id": "entry_b5b7a9ca",
       "lecture_request_id": "req_sub_ty_os_div_ty_b_lec3",
       "subject_id": "sub_ty_os",
       "subject_name": "Operating Systems",
@@ -3401,17 +3401,17 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
-      "day": "Thursday",
-      "start_time": "16:15",
-      "end_time": "17:15",
+      "cluster_id": null,
+      "day": "Wednesday",
+      "start_time": "12:15",
+      "end_time": "13:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_54dacb68",
+      "id": "entry_3f82f8e1",
       "lecture_request_id": "req_sub_ty_os_div_ty_c_lec3",
       "subject_id": "sub_ty_os",
       "subject_name": "Operating Systems",
@@ -3432,7 +3432,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -3442,7 +3442,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_6c42d9da",
+      "id": "entry_677eda16",
       "lecture_request_id": "req_sub_ty_cn_div_ty_a_lec3",
       "subject_id": "sub_ty_cn",
       "subject_name": "Computer Networks",
@@ -3463,7 +3463,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -3473,7 +3473,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_1242797a",
+      "id": "entry_0f2fdebd",
       "lecture_request_id": "req_sub_ty_cn_div_ty_b_lec3",
       "subject_id": "sub_ty_cn",
       "subject_name": "Computer Networks",
@@ -3494,7 +3494,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -3504,7 +3504,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_ece204a8",
+      "id": "entry_be523268",
       "lecture_request_id": "req_sub_ty_cn_div_ty_c_lec3",
       "subject_id": "sub_ty_cn",
       "subject_name": "Computer Networks",
@@ -3525,7 +3525,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "14:45",
       "end_time": "15:45",
@@ -3535,7 +3535,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_bf88c901",
+      "id": "entry_f543881c",
       "lecture_request_id": "req_sub_sy_coa_div_sy_c_lec1",
       "subject_id": "sub_sy_coa",
       "subject_name": "Computer Organization & Architecture",
@@ -3556,7 +3556,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Wednesday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -3566,7 +3566,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_7b542af1",
+      "id": "entry_35e4f786",
       "lecture_request_id": "req_sub_ty_ai_div_ty_c_lec1",
       "subject_id": "sub_ty_ai",
       "subject_name": "Artificial Intelligence",
@@ -3577,8 +3577,8 @@
       "batch_name": null,
       "faculty_id": "fac_10",
       "faculty_name": "Dr. Kavita Nair",
-      "room_id": "room_302",
-      "room_name": "Classroom 302 (TY-B)",
+      "room_id": "room_303",
+      "room_name": "Classroom 303 (TY-C)",
       "fixed_room_id": null,
       "fixed_room_name": null,
       "is_elective": false,
@@ -3587,17 +3587,17 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
-      "day": "Monday",
-      "start_time": "11:15",
-      "end_time": "12:15",
+      "cluster_id": null,
+      "day": "Wednesday",
+      "start_time": "12:15",
+      "end_time": "13:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_cc21467c",
+      "id": "entry_261ca3df",
       "lecture_request_id": "req_sub_sy_coa_div_sy_b_lec1",
       "subject_id": "sub_sy_coa",
       "subject_name": "Computer Organization & Architecture",
@@ -3618,7 +3618,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -3628,7 +3628,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_0322e2d8",
+      "id": "entry_600b5c17",
       "lecture_request_id": "req_sub_ty_ai_div_ty_a_lec1",
       "subject_id": "sub_ty_ai",
       "subject_name": "Artificial Intelligence",
@@ -3649,7 +3649,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -3659,7 +3659,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_9cf6b0fb",
+      "id": "entry_9016c856",
       "lecture_request_id": "req_sub_ty_ai_div_ty_b_lec1",
       "subject_id": "sub_ty_ai",
       "subject_name": "Artificial Intelligence",
@@ -3680,7 +3680,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -3690,7 +3690,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_58fd19f4",
+      "id": "entry_d2db4456",
       "lecture_request_id": "req_sub_sy_coa_div_sy_a_lec1",
       "subject_id": "sub_sy_coa",
       "subject_name": "Computer Organization & Architecture",
@@ -3711,7 +3711,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -3721,7 +3721,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_01eff940",
+      "id": "entry_eb331feb",
       "lecture_request_id": "req_sub_sy_coa_div_sy_c_lec2",
       "subject_id": "sub_sy_coa",
       "subject_name": "Computer Organization & Architecture",
@@ -3742,7 +3742,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -3752,7 +3752,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_7d727f71",
+      "id": "entry_ba2363ac",
       "lecture_request_id": "req_sub_sy_coa_div_sy_b_lec2",
       "subject_id": "sub_sy_coa",
       "subject_name": "Computer Organization & Architecture",
@@ -3773,7 +3773,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -3783,7 +3783,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_a38815b5",
+      "id": "entry_d06cc369",
       "lecture_request_id": "req_sub_ty_ai_div_ty_a_lec2",
       "subject_id": "sub_ty_ai",
       "subject_name": "Artificial Intelligence",
@@ -3804,7 +3804,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -3814,7 +3814,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_f9d824ce",
+      "id": "entry_f99fa901",
       "lecture_request_id": "req_sub_ty_ai_div_ty_b_lec2",
       "subject_id": "sub_ty_ai",
       "subject_name": "Artificial Intelligence",
@@ -3835,7 +3835,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Thursday",
       "start_time": "10:15",
       "end_time": "11:15",
@@ -3845,7 +3845,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_bda49e05",
+      "id": "entry_195b2808",
       "lecture_request_id": "req_sub_ty_ai_div_ty_c_lec2",
       "subject_id": "sub_ty_ai",
       "subject_name": "Artificial Intelligence",
@@ -3866,17 +3866,17 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
-      "day": "Friday",
-      "start_time": "10:15",
-      "end_time": "11:15",
+      "cluster_id": null,
+      "day": "Monday",
+      "start_time": "11:15",
+      "end_time": "12:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_485294cc",
+      "id": "entry_844af2a3",
       "lecture_request_id": "req_sub_sy_coa_div_sy_a_lec2",
       "subject_id": "sub_sy_coa",
       "subject_name": "Computer Organization & Architecture",
@@ -3897,7 +3897,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Monday",
       "start_time": "11:15",
       "end_time": "12:15",
@@ -3907,7 +3907,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_76fbcdaa",
+      "id": "entry_c11edd72",
       "lecture_request_id": "req_sub_sy_coa_div_sy_c_lec3",
       "subject_id": "sub_sy_coa",
       "subject_name": "Computer Organization & Architecture",
@@ -3928,7 +3928,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "15:45",
       "end_time": "16:45",
@@ -3938,7 +3938,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_2a35a470",
+      "id": "entry_866c35f8",
       "lecture_request_id": "req_sub_sy_coa_div_sy_b_lec3",
       "subject_id": "sub_sy_coa",
       "subject_name": "Computer Organization & Architecture",
@@ -3959,7 +3959,7 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "14:45",
       "end_time": "15:45",
@@ -3969,7 +3969,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_199eecbf",
+      "id": "entry_ce4aa300",
       "lecture_request_id": "req_sub_sy_coa_div_sy_a_lec3",
       "subject_id": "sub_sy_coa",
       "subject_name": "Computer Organization & Architecture",
@@ -3980,8 +3980,8 @@
       "batch_name": null,
       "faculty_id": "fac_07",
       "faculty_name": "Prof. Pooja Shah",
-      "room_id": "room_201",
-      "room_name": "Classroom 201 (SY-A)",
+      "room_id": "room_202",
+      "room_name": "Classroom 202 (SY-B)",
       "fixed_room_id": null,
       "fixed_room_name": null,
       "is_elective": false,
@@ -3990,17 +3990,17 @@
       "elective_group_name": null,
       "floor_id": "floor_2",
       "floor_name": null,
-      "cluster_id": "2nd Floor • Cluster 1",
-      "day": "Tuesday",
-      "start_time": "12:15",
-      "end_time": "13:15",
+      "cluster_id": null,
+      "day": "Wednesday",
+      "start_time": "09:15",
+      "end_time": "10:15",
       "type": "Theory",
       "duration_minutes": 60,
       "student_capacity": 65,
       "is_manual": false
     },
     {
-      "id": "entry_14030130",
+      "id": "entry_a3b7af50",
       "lecture_request_id": "req_sub_ty_ai_div_ty_a_lec3",
       "subject_id": "sub_ty_ai",
       "subject_name": "Artificial Intelligence",
@@ -4021,7 +4021,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Friday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -4031,7 +4031,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_1acf5714",
+      "id": "entry_b849b758",
       "lecture_request_id": "req_sub_ty_ai_div_ty_b_lec3",
       "subject_id": "sub_ty_ai",
       "subject_name": "Artificial Intelligence",
@@ -4052,7 +4052,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "09:15",
       "end_time": "10:15",
@@ -4062,7 +4062,7 @@
       "is_manual": false
     },
     {
-      "id": "entry_a0b144c5",
+      "id": "entry_997b9535",
       "lecture_request_id": "req_sub_ty_ai_div_ty_c_lec3",
       "subject_id": "sub_ty_ai",
       "subject_name": "Artificial Intelligence",
@@ -4083,7 +4083,7 @@
       "elective_group_name": null,
       "floor_id": "floor_3",
       "floor_name": null,
-      "cluster_id": "3rd Floor • Cluster 1",
+      "cluster_id": null,
       "day": "Tuesday",
       "start_time": "12:15",
       "end_time": "13:15",
@@ -4093,5 +4093,12 @@
       "is_manual": false
     }
   ],
-  "last_generated": "2026-11-29T23:02:26.210714"
+  "last_generated": "2026-11-30T21:23:08.450463",
+  "statistics": {
+    "total_requests": 132,
+    "scheduled_count": 132,
+    "unscheduled_count": 0,
+    "backtracking_attempts": 0,
+    "is_conflict_free": true
+  }
 }

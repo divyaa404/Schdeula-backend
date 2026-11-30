@@ -1628,72 +1628,76 @@ def format_orchestration_response(result_state: dict, store, sqlite_store) -> di
 
 
 @app.route("/api/timetable/generate", methods=["POST"])
-@require_role(["main_admin"])
+@require_role(["main_admin", "academic_admin"])
 def generate_timetable():
-    # 1. Back up data prior to timetable generation
-    backup_mgr.create_backup(label="pre_generate")
-
-    faculty = store.read("faculty.json") or []
-    rooms = store.read("rooms.json") or []
-    years = store.read("academic_years.json") or []
-    divisions = store.read("divisions.json") or []
-    batches = store.read("batches.json") or []
-    subjects = store.read("subjects.json") or []
-    assignments = store.read("faculty_assignments.json") or []
-    settings = store.read("settings.json") or {}
-    floors = store.read("floors.json") or []
-    building_graph = store.read("building_graph.json") or []
-    faculty_availability = store.read("faculty_availability.json") or []
-
-    # Sync to SQLite permanent store
     try:
-        sqlite_store.sync_from_json_store(store)
+        # 1. Back up data prior to timetable generation
+        backup_mgr.create_backup(label="pre_generate")
+
+        faculty = store.read("faculty.json") or []
+        rooms = store.read("rooms.json") or []
+        years = store.read("academic_years.json") or []
+        divisions = store.read("divisions.json") or []
+        batches = store.read("batches.json") or []
+        subjects = store.read("subjects.json") or []
+        assignments = store.read("faculty_assignments.json") or []
+        settings = store.read("settings.json") or {}
+        floors = store.read("floors.json") or []
+        building_graph = store.read("building_graph.json") or []
+        faculty_availability = store.read("faculty_availability.json") or []
+
+        # Sync to SQLite permanent store
+        try:
+            sqlite_store.sync_from_json_store(store)
+        except Exception as e:
+            app.logger.warning(f"SQLite sync warning: {e}")
+
+        req_json = request.get_json(silent=True) or {}
+        thread_id = req_json.get("thread_id") or f"orch_{uuid.uuid4().hex[:8]}"
+
+        checkpointer = get_default_checkpointer()
+        result_state = run_langgraph_orchestration(
+            faculty=faculty,
+            rooms=rooms,
+            academic_years=years,
+            divisions=divisions,
+            batches=batches,
+            subjects=subjects,
+            assignments=assignments,
+            settings=settings,
+            floors_data=floors,
+            building_distances_data=building_graph,
+            faculty_availability_data=faculty_availability,
+            thread_id=thread_id,
+            checkpointer=checkpointer,
+        )
+
+        if result_state.get("requires_admin_intervention") and not result_state.get("admin_approved"):
+            return jsonify({
+                "status": "intervention_required",
+                "thread_id": thread_id,
+                "message": "Resource contention or bottleneck detected requiring admin intervention.",
+                "reason": result_state.get("intervention_reason"),
+                "unscheduled_count": len(result_state.get("unscheduled_requests", [])),
+                "scheduled_count": len(result_state.get("scheduled_entries", [])),
+                "unscheduled_lectures": [
+                    {
+                        "subject_name": u.get("subject_name"),
+                        "year_id": u.get("year_id"),
+                        "division_name": u.get("division_name"),
+                        "batch_name": u.get("batch_name"),
+                        "reason": u.get("unscheduled_reason"),
+                    }
+                    for u in result_state.get("unscheduled_requests", [])
+                ],
+                "execution_logs": result_state.get("execution_logs", []),
+            }), 200
+
+        response_data = format_orchestration_response(result_state, store, sqlite_store)
+        return jsonify(response_data)
     except Exception as e:
-        app.logger.warning(f"SQLite sync warning: {e}")
-
-    req_json = request.get_json(silent=True) or {}
-    thread_id = req_json.get("thread_id") or f"orch_{uuid.uuid4().hex[:8]}"
-
-    checkpointer = get_default_checkpointer()
-    result_state = run_langgraph_orchestration(
-        faculty=faculty,
-        rooms=rooms,
-        academic_years=years,
-        divisions=divisions,
-        batches=batches,
-        subjects=subjects,
-        assignments=assignments,
-        settings=settings,
-        floors_data=floors,
-        building_distances_data=building_graph,
-        faculty_availability_data=faculty_availability,
-        thread_id=thread_id,
-        checkpointer=checkpointer,
-    )
-
-    if result_state.get("requires_admin_intervention") and not result_state.get("admin_approved"):
-        return jsonify({
-            "status": "intervention_required",
-            "thread_id": thread_id,
-            "message": "Resource contention or bottleneck detected requiring admin intervention.",
-            "reason": result_state.get("intervention_reason"),
-            "unscheduled_count": len(result_state.get("unscheduled_requests", [])),
-            "scheduled_count": len(result_state.get("scheduled_entries", [])),
-            "unscheduled_lectures": [
-                {
-                    "subject_name": u.get("subject_name"),
-                    "year_id": u.get("year_id"),
-                    "division_name": u.get("division_name"),
-                    "batch_name": u.get("batch_name"),
-                    "reason": u.get("unscheduled_reason"),
-                }
-                for u in result_state.get("unscheduled_requests", [])
-            ],
-            "execution_logs": result_state.get("execution_logs", []),
-        }), 200
-
-    response_data = format_orchestration_response(result_state, store, sqlite_store)
-    return jsonify(response_data)
+        app.logger.error("Error in generate_timetable: %s", e, exc_info=True)
+        return jsonify({"error": f"Timetable generation failed: {str(e)}", "success": False}), 500
 
 
 @app.route("/api/timetable/generate-stream", methods=["GET", "POST"])
@@ -1723,160 +1727,164 @@ def generate_timetable_stream():
 
     def event_stream():
         import time as pytime
+        try:
+            yield f"event: progress\ndata: {json.dumps({'event': 'INIT', 'message': 'Loading academic requirements and departmental resources...', 'progress': 5})}\n\n"
+            pytime.sleep(0.04)
 
-        yield f"event: progress\ndata: {json.dumps({'event': 'INIT', 'message': 'Loading academic requirements and departmental resources...', 'progress': 5})}\n\n"
-        pytime.sleep(0.04)
+            # 1. Year Agent request generation events
+            yield f"event: progress\ndata: {json.dumps({'event': 'AGENT_FY', 'message': 'FY Agent loading first year requirements...', 'progress': 12})}\n\n"
+            pytime.sleep(0.03)
+            yield f"event: progress\ndata: {json.dumps({'event': 'AGENT_SY', 'message': 'SY Agent generating theory lectures & practical batches...', 'progress': 22})}\n\n"
+            pytime.sleep(0.03)
+            yield f"event: progress\ndata: {json.dumps({'event': 'AGENT_TY', 'message': 'TY Agent generating core lectures, labs & MDM electives...', 'progress': 32})}\n\n"
+            pytime.sleep(0.03)
+            yield f"event: progress\ndata: {json.dumps({'event': 'AGENT_BE', 'message': 'BE Agent generating final year capstone & elective sessions...', 'progress': 40})}\n\n"
+            pytime.sleep(0.03)
 
-        # 1. Year Agent request generation events
-        yield f"event: progress\ndata: {json.dumps({'event': 'AGENT_FY', 'message': 'FY Agent loading first year requirements...', 'progress': 12})}\n\n"
-        pytime.sleep(0.03)
-        yield f"event: progress\ndata: {json.dumps({'event': 'AGENT_SY', 'message': 'SY Agent generating theory lectures & practical batches...', 'progress': 22})}\n\n"
-        pytime.sleep(0.03)
-        yield f"event: progress\ndata: {json.dumps({'event': 'AGENT_TY', 'message': 'TY Agent generating core lectures, labs & MDM electives...', 'progress': 32})}\n\n"
-        pytime.sleep(0.03)
-        yield f"event: progress\ndata: {json.dumps({'event': 'AGENT_BE', 'message': 'BE Agent generating final year capstone & elective sessions...', 'progress': 40})}\n\n"
-        pytime.sleep(0.03)
+            # 2. Heuristic scheduling coordination
+            yield f"event: progress\ndata: {json.dumps({'event': 'SCHEDULING_START', 'message': 'Coordinating cross-year MRV heuristic & flexibility protection...', 'progress': 48})}\n\n"
 
-        # 2. Heuristic scheduling coordination
-        yield f"event: progress\ndata: {json.dumps({'event': 'SCHEDULING_START', 'message': 'Coordinating cross-year MRV heuristic & flexibility protection...', 'progress': 48})}\n\n"
+            coordinator = SchedulingCoordinator(
+                faculty_data=faculty,
+                rooms_data=rooms,
+                academic_years_data=years,
+                divisions_data=divisions,
+                batches_data=batches,
+                subjects_data=subjects,
+                faculty_assignments_data=assignments,
+                settings_data=settings,
+                floors_data=floors,
+                building_distances_data=building_graph,
+                faculty_availability_data=store.read("faculty_availability.json") or [],
+            )
+            coord_res = coordinator.run_scheduling()
+            draft_entries = coord_res.get("timetable_entries") or coord_res.get("entries") or []
+            unscheduled = coord_res.get("unscheduled_lectures") or coord_res.get("unscheduled_requests") or []
+            backtrack_cnt = coord_res.get("backtracking_attempts", 0)
 
-        coordinator = SchedulingCoordinator(
-            faculty_data=faculty,
-            rooms_data=rooms,
-            academic_years_data=years,
-            divisions_data=divisions,
-            batches_data=batches,
-            subjects_data=subjects,
-            faculty_assignments_data=assignments,
-            settings_data=settings,
-            floors_data=floors,
-            building_distances_data=building_graph,
-            faculty_availability_data=store.read("faculty_availability.json") or [],
-        )
-        coord_res = coordinator.run_scheduling()
-        draft_entries = coord_res.get("timetable_entries") or coord_res.get("entries") or []
-        unscheduled = coord_res.get("unscheduled_lectures") or coord_res.get("unscheduled_requests") or []
-        backtrack_cnt = coord_res.get("backtracking_attempts", 0)
+            yield f"event: progress\ndata: {json.dumps({'event': 'SCHEDULING_PROGRESS', 'message': f'Allocated {len(draft_entries)} candidate lecture & lab sessions.', 'progress': 68, 'partial_count': len(draft_entries), 'current_entries_count': len(draft_entries), 'backtracking_attempts': backtrack_cnt})}\n\n"
 
-        yield f"event: progress\ndata: {json.dumps({'event': 'SCHEDULING_PROGRESS', 'message': f'Allocated {len(draft_entries)} candidate lecture & lab sessions.', 'progress': 68, 'partial_count': len(draft_entries), 'current_entries_count': len(draft_entries), 'backtracking_attempts': backtrack_cnt})}\n\n"
+            # 3. Automatic Clash Detection & Self-Repair Loop
+            faculty_avail = store.read("faculty_availability.json") or []
+            validator = ConstraintValidator(faculty, rooms, subjects, settings, faculty_availability=faculty_avail)
+            val_check = validator.validate_all(draft_entries)
 
-        # 3. Automatic Clash Detection & Self-Repair Loop
-        faculty_avail = store.read("faculty_availability.json") or []
-        validator = ConstraintValidator(faculty, rooms, subjects, settings, faculty_availability=faculty_avail)
-        val_check = validator.validate_all(draft_entries)
+            if not val_check["is_valid"] or unscheduled:
+                hard_cnt = val_check.get("hard_conflicts_count", 0)
+                yield f"event: progress\ndata: {json.dumps({'event': 'SELF_REPAIR_START', 'message': f'Detected {hard_cnt} clash(es) / {len(unscheduled)} unscheduled. Running automatic self-repair loop...', 'progress': 76})}\n\n"
+                u_dicts = [
+                    {
+                        "id": req.id if hasattr(req, "id") else req.get("id"),
+                        "subject_id": req.subject_id if hasattr(req, "subject_id") else req.get("subject_id"),
+                        "subject_name": req.subject_name if hasattr(req, "subject_name") else req.get("subject_name"),
+                        "year_id": req.year_id if hasattr(req, "year_id") else req.get("year_id"),
+                        "division_id": req.division_id if hasattr(req, "division_id") else req.get("division_id"),
+                        "division_name": req.division_name if hasattr(req, "division_name") else req.get("division_name"),
+                        "batch_id": getattr(req, "batch_id", None) if hasattr(req, "batch_id") else req.get("batch_id"),
+                        "batch_name": getattr(req, "batch_name", None) if hasattr(req, "batch_name") else req.get("batch_name"),
+                        "duration_minutes": getattr(req, "duration_minutes", 60) if hasattr(req, "duration_minutes") else req.get("duration_minutes", 60),
+                        "type": getattr(req, "type", "Theory") if hasattr(req, "type") else req.get("type", "Theory"),
+                        "eligible_faculty_ids": getattr(req, "eligible_faculty_ids", []) if hasattr(req, "eligible_faculty_ids") else req.get("eligible_faculty_ids", []),
+                        "student_capacity": getattr(req, "student_capacity", 0) if hasattr(req, "student_capacity") else req.get("student_capacity", 0),
+                        "fixed_room_id": getattr(req, "fixed_room_id", None) if hasattr(req, "fixed_room_id") else req.get("fixed_room_id"),
+                        "fixed_room_name": getattr(req, "fixed_room_name", None) if hasattr(req, "fixed_room_name") else req.get("fixed_room_name"),
+                    }
+                    for req in unscheduled
+                ]
+                repairer = TimetableSelfRepair(
+                    faculty_data=faculty,
+                    rooms_data=rooms,
+                    subjects_data=subjects,
+                    divisions_data=divisions,
+                    batches_data=batches,
+                    assignments_data=assignments,
+                    settings_data=settings,
+                    faculty_availability=faculty_avail,
+                )
+                repair_res = repairer.repair(draft_entries, u_dicts)
+                draft_entries = repair_res["entries"]
+                val_check = repair_res["validation_report"]
+                attempts_cnt = repair_res.get("attempts_performed", 0)
+                hard_rem = val_check.get("hard_conflicts_count", 0)
+                yield f"event: progress\ndata: {json.dumps({'event': 'SELF_REPAIR_PROGRESS', 'message': f'Self-repair completed in {attempts_cnt} attempt(s). Clashes remaining: {hard_rem}.', 'progress': 84})}\n\n"
 
-        if not val_check["is_valid"] or unscheduled:
-            hard_cnt = val_check.get("hard_conflicts_count", 0)
-            yield f"event: progress\ndata: {json.dumps({'event': 'SELF_REPAIR_START', 'message': f'Detected {hard_cnt} clash(es) / {len(unscheduled)} unscheduled. Running automatic self-repair loop...', 'progress': 76})}\n\n"
-            u_dicts = [
-                {
-                    "id": req.id if hasattr(req, "id") else req.get("id"),
-                    "subject_id": req.subject_id if hasattr(req, "subject_id") else req.get("subject_id"),
-                    "subject_name": req.subject_name if hasattr(req, "subject_name") else req.get("subject_name"),
-                    "year_id": req.year_id if hasattr(req, "year_id") else req.get("year_id"),
-                    "division_id": req.division_id if hasattr(req, "division_id") else req.get("division_id"),
-                    "division_name": req.division_name if hasattr(req, "division_name") else req.get("division_name"),
-                    "batch_id": getattr(req, "batch_id", None) if hasattr(req, "batch_id") else req.get("batch_id"),
-                    "batch_name": getattr(req, "batch_name", None) if hasattr(req, "batch_name") else req.get("batch_name"),
-                    "duration_minutes": getattr(req, "duration_minutes", 60) if hasattr(req, "duration_minutes") else req.get("duration_minutes", 60),
-                    "type": getattr(req, "type", "Theory") if hasattr(req, "type") else req.get("type", "Theory"),
-                    "eligible_faculty_ids": getattr(req, "eligible_faculty_ids", []) if hasattr(req, "eligible_faculty_ids") else req.get("eligible_faculty_ids", []),
-                    "student_capacity": getattr(req, "student_capacity", 0) if hasattr(req, "student_capacity") else req.get("student_capacity", 0),
-                    "fixed_room_id": getattr(req, "fixed_room_id", None) if hasattr(req, "fixed_room_id") else req.get("fixed_room_id"),
-                    "fixed_room_name": getattr(req, "fixed_room_name", None) if hasattr(req, "fixed_room_name") else req.get("fixed_room_name"),
-                }
-                for req in unscheduled
-            ]
-            repairer = TimetableSelfRepair(
+            # 4. Normalization with Simulated Annealing Cooling Factor
+            yield f"event: progress\ndata: {json.dumps({'event': 'NORMALIZATION_START', 'message': 'Running Simulated Annealing subject distribution balancing (T=1.0)...', 'progress': 88})}\n\n"
+            normalizer = TimetableNormalizationEngine(
                 faculty_data=faculty,
                 rooms_data=rooms,
                 subjects_data=subjects,
-                divisions_data=divisions,
-                batches_data=batches,
-                assignments_data=assignments,
                 settings_data=settings,
-                faculty_availability=faculty_avail,
             )
-            repair_res = repairer.repair(draft_entries, u_dicts)
-            draft_entries = repair_res["entries"]
-            val_check = repair_res["validation_report"]
-            attempts_cnt = repair_res.get("attempts_performed", 0)
-            hard_rem = val_check.get("hard_conflicts_count", 0)
-            yield f"event: progress\ndata: {json.dumps({'event': 'SELF_REPAIR_PROGRESS', 'message': f'Self-repair completed in {attempts_cnt} attempt(s). Clashes remaining: {hard_rem}.', 'progress': 84})}\n\n"
+            norm_res = normalizer.normalize(draft_entries)
+            if norm_res["success"]:
+                draft_entries = norm_res["entries"]
+                final_sc = norm_res.get("final_score", 0.0)
+                swaps_acc = norm_res.get("swaps_accepted", 0)
+                yield f"event: progress\ndata: {json.dumps({'event': 'NORMALIZATION_PROGRESS', 'message': f'Normalization balanced subject distribution (Final score: {final_sc:.1f}, {swaps_acc} transitions).', 'progress': 94})}\n\n"
 
-        # 4. Normalization with Simulated Annealing Cooling Factor
-        yield f"event: progress\ndata: {json.dumps({'event': 'NORMALIZATION_START', 'message': 'Running Simulated Annealing subject distribution balancing (T=1.0)...', 'progress': 88})}\n\n"
-        normalizer = TimetableNormalizationEngine(
-            faculty_data=faculty,
-            rooms_data=rooms,
-            subjects_data=subjects,
-            settings_data=settings,
-        )
-        norm_res = normalizer.normalize(draft_entries)
-        if norm_res["success"]:
-            draft_entries = norm_res["entries"]
-            final_sc = norm_res.get("final_score", 0.0)
-            swaps_acc = norm_res.get("swaps_accepted", 0)
-            yield f"event: progress\ndata: {json.dumps({'event': 'NORMALIZATION_PROGRESS', 'message': f'Normalization balanced subject distribution (Final score: {final_sc:.1f}, {swaps_acc} transitions).', 'progress': 94})}\n\n"
+            # 5. Final Validation and Safe Commit
+            yield f"event: progress\ndata: {json.dumps({'event': 'FINAL_VALIDATION', 'message': 'Executing final multi-constraint validation on draft...', 'progress': 97})}\n\n"
+            final_val = validator.validate_all(draft_entries)
 
-        # 5. Final Validation and Safe Commit
-        yield f"event: progress\ndata: {json.dumps({'event': 'FINAL_VALIDATION', 'message': 'Executing final multi-constraint validation on draft...', 'progress': 97})}\n\n"
-        final_val = validator.validate_all(draft_entries)
+            if final_val["is_valid"]:
+                # Commit verified draft to official published timetable
+                published_tt = {
+                    "entries": draft_entries,
+                    "last_generated": datetime.datetime.now().isoformat(),
+                }
+                store.write("timetable.json", published_tt)
+                try:
+                    sqlite_store.save_timetable(published_tt)
+                except Exception as e:
+                    app.logger.warning(f"SQLite save warning: {e}")
 
-        if final_val["is_valid"]:
-            # Commit verified draft to official published timetable
-            published_tt = {
-                "entries": draft_entries,
-                "last_generated": datetime.datetime.now().isoformat(),
-            }
-            store.write("timetable.json", published_tt)
-            try:
-                sqlite_store.save_timetable(published_tt)
-            except Exception as e:
-                app.logger.warning(f"SQLite save warning: {e}")
+                # Save execution log
+                log_entry = {
+                    "id": f"log_{uuid.uuid4().hex[:8]}",
+                    "timestamp": datetime.datetime.now().isoformat(),
+                    "duration_seconds": 1.2,
+                    "total_requests": len(draft_entries),
+                    "scheduled_count": len(draft_entries),
+                    "unscheduled_count": 0,
+                    "backtracking_attempts": coord_res.get("backtracking_attempts", 0),
+                    "is_conflict_free": True,
+                    "validation_report": final_val,
+                    "execution_logs": coord_res.get("log", {}).get("execution_logs", []),
+                }
+                logs_list = store.read("scheduling_logs.json") or []
+                logs_list.append(log_entry)
+                if len(logs_list) > 30:
+                    logs_list = logs_list[-30:]
+                store.write("scheduling_logs.json", logs_list)
 
-            # Save execution log
-            log_entry = {
-                "id": f"log_{uuid.uuid4().hex[:8]}",
-                "timestamp": datetime.datetime.now().isoformat(),
-                "duration_seconds": 1.2,
-                "total_requests": len(draft_entries),
-                "scheduled_count": len(draft_entries),
-                "unscheduled_count": 0,
-                "backtracking_attempts": coord_res.get("backtracking_attempts", 0),
-                "is_conflict_free": True,
-                "validation_report": final_val,
-                "execution_logs": coord_res.get("log", {}).get("execution_logs", []),
-            }
-            logs_list = store.read("scheduling_logs.json") or []
-            logs_list.append(log_entry)
-            if len(logs_list) > 30:
-                logs_list = logs_list[-30:]
-            store.write("scheduling_logs.json", logs_list)
+                record_audit_log(
+                    action="TIMETABLE_AUTO_GENERATION",
+                    details=f"Generated and published clash-free timetable with {len(draft_entries)} lectures.",
+                    user=get_current_user(),
+                )
 
-            record_audit_log(
-                action="TIMETABLE_AUTO_GENERATION",
-                details=f"Generated and published clash-free timetable with {len(draft_entries)} lectures.",
-                user=get_current_user(),
-            )
-
-            yield f"event: complete\ndata: {json.dumps({'event': 'COMPLETE', 'success': True, 'message': f'Timetable generated successfully! {len(draft_entries)} lectures scheduled, 0 clashes.', 'scheduled_count': len(draft_entries), 'timetable_entries': draft_entries, 'entries': draft_entries, 'execution_logs': coord_res.get('log', {}).get('execution_logs', []), 'backtracking_attempts': backtrack_cnt, 'self_repair_applied': True, 'cooling_factor_applied': True, 'validation_report': final_val, 'progress': 100})}\n\n"
-        else:
-            # Save draft and ensure timetable.json & SQLite also keep these entries so frontend and backend remain in sync
-            draft_tt = {
-                "entries": draft_entries,
-                "status": "draft_with_conflicts",
-                "validation_report": final_val,
-                "last_generated": datetime.datetime.now().isoformat(),
-            }
-            store.write("draft_timetable.json", draft_tt)
-            store.write("timetable.json", draft_tt)
-            try:
-                sqlite_store.save_timetable(draft_tt)
-            except Exception as e:
-                app.logger.warning(f"SQLite save warning: {e}")
-            unres_cnt = final_val.get("hard_conflicts_count", 0)
-            yield f"event: complete\ndata: {json.dumps({'event': 'COMPLETE', 'success': False, 'message': f'Draft generated with {unres_cnt} unresolved conflicts. Published timetable preserved safely.', 'unresolved_count': unres_cnt, 'scheduled_count': len(draft_entries), 'timetable_entries': draft_entries, 'entries': draft_entries, 'backtracking_attempts': backtrack_cnt, 'validation_report': final_val, 'progress': 100})}\n\n"
+                yield f"event: complete\ndata: {json.dumps({'event': 'COMPLETE', 'success': True, 'message': f'Timetable generated successfully! {len(draft_entries)} lectures scheduled, 0 clashes.', 'scheduled_count': len(draft_entries), 'timetable_entries': draft_entries, 'entries': draft_entries, 'execution_logs': coord_res.get('log', {}).get('execution_logs', []), 'backtracking_attempts': backtrack_cnt, 'self_repair_applied': True, 'cooling_factor_applied': True, 'validation_report': final_val, 'progress': 100})}\n\n"
+            else:
+                # Save draft and ensure timetable.json & SQLite also keep these entries so frontend and backend remain in sync
+                draft_tt = {
+                    "entries": draft_entries,
+                    "status": "draft_with_conflicts",
+                    "validation_report": final_val,
+                    "last_generated": datetime.datetime.now().isoformat(),
+                }
+                store.write("draft_timetable.json", draft_tt)
+                store.write("timetable.json", draft_tt)
+                try:
+                    sqlite_store.save_timetable(draft_tt)
+                except Exception as e:
+                    app.logger.warning(f"SQLite save warning: {e}")
+                unres_cnt = final_val.get("hard_conflicts_count", 0)
+                yield f"event: complete\ndata: {json.dumps({'event': 'COMPLETE', 'success': False, 'message': f'Draft generated with {unres_cnt} unresolved conflicts. Published timetable preserved safely.', 'unresolved_count': unres_cnt, 'scheduled_count': len(draft_entries), 'timetable_entries': draft_entries, 'entries': draft_entries, 'backtracking_attempts': backtrack_cnt, 'validation_report': final_val, 'progress': 100})}\n\n"
+            yield f": stream-finished\n\n"
+        except Exception as e:
+            app.logger.error("SSE Timetable Generation error: %s", e, exc_info=True)
+            yield f"event: server_error\ndata: {json.dumps({'event': 'ERROR', 'error': str(e), 'message': f'Generation error: {str(e)}'})}\n\n"
 
     resp = Response(stream_with_context(event_stream()), mimetype="text/event-stream")
     resp.headers["Cache-Control"] = "no-cache, no-transform"
