@@ -1728,6 +1728,8 @@ def generate_timetable_stream():
     def event_stream():
         import time as pytime
         try:
+            # Send initial padding so reverse proxies (Render, Cloudflare, Nginx) flush their buffer immediately
+            yield f": {' ' * 2048}\n\n"
             yield f"event: progress\ndata: {json.dumps({'event': 'INIT', 'message': 'Loading academic requirements and departmental resources...', 'progress': 5})}\n\n"
             pytime.sleep(0.04)
 
@@ -1890,6 +1892,7 @@ def generate_timetable_stream():
     resp.headers["Cache-Control"] = "no-cache, no-transform"
     resp.headers["X-Accel-Buffering"] = "no"
     resp.headers["Connection"] = "keep-alive"
+    resp.headers["Content-Type"] = "text/event-stream; charset=utf-8"
     return resp
 
 
